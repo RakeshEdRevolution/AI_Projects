@@ -1,0 +1,5 @@
+streamlit==1.*
+pandas==2.*
+google-cloud-bigquery==3.*
+google-cloud-aiplatform==1.*
+db-dtypes==1.*
