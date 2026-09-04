@@ -4,8 +4,7 @@ PROJECT_ID = os.environ["PROJECT_ID"]
 REGION = os.environ.get("REGION", "us-central1")
 DATASET = os.environ.get("BQ_DATASET", "clickstream_analytics")
 TABLE = os.environ.get("BQ_TABLE", "events")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash-001")
-
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 FULL_TABLE_ID = f"{PROJECT_ID}.{DATASET}.{TABLE}"
 
 TABLE_SCHEMA_DESCRIPTION = f"""
